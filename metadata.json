@@ -1,0 +1,5 @@
+{
+  "name": "Image Format Converter",
+  "description": "A versatile and user-friendly web application to convert images between various formats like PNG, JPG, WEBP, and HEIC. Upload your images, choose the desired output format, and download the converted files individually or as a single zip archive.",
+  "requestFramePermissions": []
+}
